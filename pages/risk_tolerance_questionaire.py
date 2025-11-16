@@ -117,9 +117,19 @@ if st.button("Submit"):
     st.write("Your risk score is:", risk_score)
     tolerances = ["Conservative","Moderate","Aggressive"]
     if risk_score<10:
-        st.success(f"Your risk tolerance is estimated to be: {tolerances[0]}")
+        user_tolerance = tolerances[0]
+        st.success(f"Your risk tolerance is estimated to be: {user_tolerance}")
     elif risk_score<18:
-        st.success(f"Your risk tolerance is estimated to be: {tolerances[1]}")
+        user_tolerance = tolerances[1]
+        st.success(f"Your risk tolerance is estimated to be: {user_tolerance}")
     else:
-        st.success(f"Your risk tolerance is estimated to be: {tolerances[2]}")
+        user_tolerance = tolerances[2]
+        st.success(f"Your risk tolerance is estimated to be: {user_tolerance}")
+    
+    # Save to session state
+    st.session_state['risk_tolerance'] = user_tolerance
+    st.session_state['risk_score'] = risk_score
+    st.session_state['questionnaire_completed'] = True
+    
+    st.info("Risk tolerance saved! Return to the main page to see your optimized portfolio.")
 

@@ -1,0 +1,45 @@
+ticker,name,volume,market_cap,sector,industry
+GS,"Goldman Sachs Group, Inc. (The)",1905076,241592401920,Financial Services,Capital Markets
+HMBL,HUMBL Inc.,130991154,12447758,Basic Materials,Other Industrial Metals & Mining
+ETN,"Eaton Corporation, PLC",2247953,137520791552,Industrials,Specialty Industrial Machinery
+B,Barrick Mining Corporation,21331568,62984433664,Basic Materials,Gold
+MFG,"Mizuho Financial Group, Inc. Sp",2442840,87627358208,Financial Services,Banks - Regional
+TWOH,Two Hands Corporation,48834615,14072376,Technology,Software - Application
+CYBL,Cyberlux Corp.,23616421,18235260,Industrials,Aerospace & Defense
+U,Unity Software Inc.,10925581,15901242368,Technology,Software - Application
+STM,STMicroelectronics N.V.,6106601,21277734912,Technology,Semiconductors
+VTRS,Viatris Inc.,9291115,12565809152,Healthcare,Drug Manufacturers - Specialty & Generic
+PFG,Principal Financial Group Inc,1206060,18590492672,Financial Services,Asset Management
+ENZC,Enzolytics Inc.,10496258,1449318,Healthcare,Biotechnology
+GLPI,"Gaming and Leisure Properties, ",2094475,12627832832,Real Estate,REIT - Specialty
+ARRY,"Array Technologies, Inc.",7311162,1249476736,Technology,Solar
+SUZ,Suzano S.A.,1804767,11125816320,Basic Materials,Paper & Paper Products
+TAL,TAL Education Group,4030032,6949318144,Consumer Defensive,Education & Training Services
+CADE,Cadence Bank,3324025,7156051968,Financial Services,Banks - Regional
+ISPC,iSpecimen Inc.,6871192,6131320,Healthcare,Diagnostics & Research
+QGEN,Qiagen N.V.,1226000,9681950720,Healthcare,Diagnostics & Research
+CIG,Comp En De Mn Cemig,2534834,6972062208,Utilities,Utilities - Diversified
+AAGC,All American Gold Corp.,5932327,1126364,Consumer Cyclical,Leisure
+DRCT,"Direct Digital Holdings, Inc.",4443753,7771791,Communication Services,Advertising Agencies
+ACRL,Atacama Resources International,4316019,4338855,Basic Materials,Other Industrial Metals & Mining
+VIST,Vista Energy S.A.B. de C.V.,1525987,5091883008,Energy,Oil & Gas E&P
+MGNI,"Magnite, Inc.",3094573,2045554688,Communication Services,Advertising Agencies
+SGML,Sigma Lithium Corporation,3817285,674550592,Basic Materials,Other Industrial Metals & Mining
+PRME,"Prime Medicine, Inc.",3694996,608320896,Healthcare,Biotechnology
+BLND,"Blend Labs, Inc.",3490843,807812928,Technology,Software - Application
+GRND,Grindr Inc.,2482993,2656476672,Technology,Software - Application
+NWBO,"Northwest Biotherapeutics, Inc.",3528995,371683008,Healthcare,Biotechnology
+AREB,"American Rebel Holdings, Inc.",3182367,6934776,Consumer Cyclical,Footwear & Accessories
+TURB,"Turbo Energy, S.A.",2948032,16491753,Technology,Solar
+FOYJ,FOY JOHNSTON INC,2500000,2812710,Energy,Oil & Gas Equipment & Services
+PRCT,PROCEPT BioRobotics Corporation,1183904,1700972544,Healthcare,Medical Devices
+HLMN,Hillman Solutions Corp.,1004928,1688799232,Industrials,Tools & Accessories
+XXII,"22nd Century Group, Inc",1603671,7406527,Consumer Defensive,Tobacco
+ACRS,"Aclaris Therapeutics, Inc.",1167914,273030016,Healthcare,Biotechnology
+GELS,Gelteq Limited,1286653,10128305,Healthcare,Drug Manufacturers - Specialty & Generic
+SLDB,Solid Biosciences Inc.,1090368,335014016,Healthcare,Biotechnology
+FTEL,Fitell Corporation,1244760,2163264,Consumer Cyclical,Specialty Retail
+WAI,Top KingWin Ltd,1235629,5101771,Financial Services,Capital Markets
+LFMD,"LifeMD, Inc.",1078404,219542528,Healthcare,Health Information Services
+LNKS,Linkers Industries Limited,1132668,4970950,Industrials,Electrical Equipment & Parts
+SLGB,Smart Logistics Global Limited,1033173,82820000,Industrials,Integrated Freight & Logistics
